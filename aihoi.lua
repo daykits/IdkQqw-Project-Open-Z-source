@@ -1,5 +1,3 @@
--- discord.gg/syncrypt
-
 local function geniter(f, s, c)
 	if type(f) ~= "function" then
 		local mt = getmetatable(f)
@@ -28,8 +26,8 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/daykits/baneno-hub-bf
 
 local lib = loadstring(game:HttpGet("https://github.com/dawid-scripts/Fluent/releases/latest/download/main.lua"))()
 local v5 = lib:CreateWindow({
-	Title = "bfnokey V1",
-	SubTitle = "by daykits",
+	Title = "CHAT-GPT",
+	SubTitle = "by OPEN-AI",
 	TabWidth = 160,
 	Size = UDim2.fromOffset(580, 460),
 	Acrylic = true,
