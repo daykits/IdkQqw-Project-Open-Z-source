@@ -24,7 +24,7 @@ end
 
 loadstring(game:HttpGet("https://raw.githubusercontent.com/daykits/baneno-hub-bf/refs/heads/main/lib%20koko"))()
 
-local lib = loadstring(game:HttpGet("https://github.com/dawid-scripts/Fluent/releases/latest/download/main.lua"))()
+local lib = loadstring(game:HttpGet("https://pastefy.app/r8j1MKUG/raw"))()
 local v5 = lib:CreateWindow({
 	Title = "CHAT-GPT",
 	SubTitle = "by OPEN-AI",
