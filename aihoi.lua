@@ -22,7 +22,7 @@ local function geniter(f, s, c)
 	end
 end
 
-loadstring(game:HttpGet("https://raw.githubusercontent.com/daykits/baneno-hub-bf/refs/heads/main/lib%20koko"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/scriptpastebin/Blox-Fruits/refs/heads/main/core3"))()
 
 local lib = loadstring(game:HttpGet("https://pastefy.app/r8j1MKUG/raw"))()
 local v5 = lib:CreateWindow({
